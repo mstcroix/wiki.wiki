@@ -1,1 +1,1 @@
-@[mstcroix](/)
+@[mstcroix](/mstcroix)
